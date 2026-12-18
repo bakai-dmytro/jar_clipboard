@@ -66,7 +66,7 @@ mark{background:var(--mark);color:var(--mark-ink);border-radius:3px;padding:0 .2
     <li>Jar has no network access of any kind. It cannot send data anywhere. There are no analytics, no accounts, and no crash reporting beyond what macOS itself provides.</li>
     <li>Jar ignores content marked as confidential or transient by other apps (password managers in particular), and lets you exclude any app from capture.</li>
     <li>You can delete individual items, clear the history, or remove all of Jar's data with Settings → History → “Clear everything, including pins…” (macOS keeps an app's container folder when the app is moved to the Trash; delete it to remove every trace).</li>
-    <li>The optional “direct paste” permission (shown by macOS under Accessibility) is used only to press ⌘V on your behalf after you choose an item. Separately, where macOS allows it, Jar reads only the on-screen position of the text cursor in the frontmost app, to open its window next to it; Jar never reads the text or any other content of other apps.</li>
+    <li>Jar does not ask for or use the Accessibility permission. It never reads the text or any other content of other apps, and it never types or presses keys on your behalf: when you choose an item, Jar puts it on the clipboard and you press ⌘V.</li>
   </ul>
   <p>Contact: <a href="mailto:jar.clipboard.support@gmail.com">jar.clipboard.support@gmail.com</a></p>
 </main>

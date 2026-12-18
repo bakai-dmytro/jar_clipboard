@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Support – Jar</title>
-<meta name="description" content="Help for Jar, the clipboard history app for Mac: the Accessibility permission, paste modes, where your data is stored, how to clear it, and keyboard shortcuts.">
+<meta name="description" content="Help for Jar, the clipboard history app for Mac: pasting, permissions, where your data is stored, how to clear it, and keyboard shortcuts.">
 <meta name="color-scheme" content="light">
 <link rel="icon" type="image/png" href="assets/icon-512.png">
 <meta property="og:title" content="Support – Jar">
-<meta property="og:description" content="Help for Jar, the clipboard history app for Mac: the Accessibility permission, paste modes, where your data is stored, how to clear it, and keyboard shortcuts.">
+<meta property="og:description" content="Help for Jar, the clipboard history app for Mac: pasting, permissions, where your data is stored, how to clear it, and keyboard shortcuts.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://jar-clipboard.app/support">
 <meta property="og:image" content="https://jar-clipboard.app/assets/og-image.png">
@@ -70,51 +70,36 @@ td:first-child{width:32%}
   <p>Answers to the questions people ask most. If yours isn't here, write to <a href="mailto:jar.clipboard.support@gmail.com">jar.clipboard.support@gmail.com</a>.</p>
   <nav class="toc" aria-label="On this page">
     <ol>
-      <li><a href="#why-accessibility">Why does Jar ask for the Accessibility permission?</a></li>
-      <li><a href="#enable">How do I turn direct paste on, or back on?</a></li>
-      <li><a href="#copy-only">Why does Return only copy?</a></li>
+      <li><a href="#permissions">Which permissions does Jar need?</a></li>
+      <li><a href="#copy-only">How do I paste an item?</a></li>
       <li><a href="#placement">Where does the panel open?</a></li>
       <li><a href="#stored">What is stored, and where?</a></li>
       <li><a href="#not-recorded">What does Jar not record?</a></li>
       <li><a href="#clear">How do I clear my data or remove Jar?</a></li>
       <li><a href="#shortcuts">Keyboard shortcuts</a></li>
-      <li><a href="#hotkey">Can I change ⌥V?</a></li>
+      <li><a href="#hotkey">Can I change ⌃V?</a></li>
       <li><a href="#restricted">What does “Clipboard access is restricted” mean?</a></li>
       <li><a href="#requirements">Which Macs and macOS versions are supported?</a></li>
       <li><a href="#contact">Contact</a></li>
     </ol>
   </nav>
 
-  <h2 id="why-accessibility">Why does Jar ask for the Accessibility permission?</h2>
-  <p>To paste into the app you were using, Jar puts your item on the clipboard and then presses <kbd>⌘V</kbd> for you. macOS allows an app to send that keystroke only after you approve it, and it lists that approval under <strong>Accessibility</strong>.</p>
+  <h2 id="permissions">Which permissions does Jar need?</h2>
+  <p>None beyond what macOS asks about clipboard access.</p>
   <ul>
-    <li>It is optional. Without it, Jar copies the item and you press <kbd>⌘V</kbd> yourself.</li>
-    <li>Jar asks for Accessibility once, on first launch, with the welcome window explaining why. After that it asks only after you choose <strong>Enable</strong>: in the welcome window, in the “Direct paste is off” banner, or in Settings → Privacy.</li>
-    <li>With the same permission, Jar can read where your text cursor is on screen, so the panel opens next to it. It reads only that position, never the text or any other content of other apps. This works only where macOS allows it.</li>
+    <li>Jar does not ask for Accessibility. It never presses keys on your behalf and never reads the text or any other content of other apps.</li>
+    <li>On macOS 15.4 and later, macOS may ask whether Jar can read what you copy (Paste from Other Apps). Choose Allow, or Jar cannot keep your history. See <a href="#restricted">“Clipboard access is restricted”</a>.</li>
     <li>Jar does not use Input Monitoring, Screen Recording, Full Disk Access or Automation, and it has no network access.</li>
   </ul>
 
-  <h2 id="enable">How do I turn direct paste on, or back on?</h2>
-  <ol>
-    <li>Open Jar's Settings (menu bar icon → Settings…) and go to <strong>Privacy</strong>. Next to “Direct paste”, click <strong>Enable</strong>. The first time, macOS shows its own prompt.</li>
-    <li>If the prompt does not appear, Jar opens System Settings for you. In Privacy &amp; Security → Accessibility, turn on Jar. If Jar isn’t in the list, click + under the list, choose Jar in your Applications folder, then switch it on.</li>
-    <li>If Jar is listed and switched on but still only copies (this can happen after an update), select it, remove it with the minus button, then add it again with the plus button.</li>
-    <li>macOS applies the permission after Jar restarts. Settings → Privacy then shows “Turned on, restart Jar to finish” with a <strong>Restart</strong> button.</li>
-  </ol>
-  <p class="aside"><strong>Newer macOS versions.</strong> Apple announced a reorganization of these privacy settings for macOS 27.3 (in beta as of November 2026). If you can't find the switch where these steps say, use the Enable and Open System Settings buttons in Jar's Settings → Privacy, which take you to the current place.</p>
-
-  <h2 id="copy-only">Why does Return only copy?</h2>
-  <p>Because the Accessibility permission is off. Jar then puts the item on the clipboard and shows <em>“Copied. Press ⌘V — enable direct paste in Settings”</em>. The panel also shows a slim “Direct paste is off · Enable” line under the search field, and its shortcuts list (the <kbd>?</kbd> button, or <kbd>⌘/</kbd>) says <kbd>↩</kbd> copies, then press <kbd>⌘V</kbd> in your app. Press <kbd>⌘V</kbd> to paste, or <a href="#enable">turn direct paste on</a>.</p>
-  <p>If the permission is on and you see <em>“Copied. Press ⌘V”</em>, sending the keystroke failed for that paste. A few apps, such as some remote-desktop windows, ignore keystrokes sent by other apps. The item is still on your clipboard.</p>
-  <p>If the permission is on and Jar still only copies, open Settings → Privacy → <strong>Paste isn't working?</strong> It checks Accessibility, Secure Input, clipboard access, capture and your shortcut, and offers a fix for each.</p>
-  <p>When another app turns on Secure Input (a password field, some terminals), macOS blocks pasting for every app. Jar then names that app and asks you to press <kbd>⌘V</kbd> yourself.</p>
-  <p><kbd>⌘↩</kbd> always copies without pasting, on purpose.</p>
+  <h2 id="copy-only">How do I paste an item?</h2>
+  <p>Press <kbd>⌃V</kbd>, pick an item and press <kbd>↩</kbd> (or click it, or press <kbd>⌘1</kbd>–<kbd>⌘9</kbd>). Jar puts it on the clipboard, closes the panel and shows <em>“Copied. Press ⌘V”</em>. You are back in the app you were using: press <kbd>⌘V</kbd> to paste. <kbd>⇧↩</kbd> copies the item as plain text.</p>
+  <p>If nothing shows up in the panel, open Settings → Privacy → <strong>Paste isn't working?</strong> It checks clipboard access, capture and your shortcut, and offers a fix for each.</p>
 
   <h2 id="placement">Where does the panel open?</h2>
   <p>Choose in Settings → General → “Open the panel at”:</p>
   <ul>
-    <li><strong>Near text cursor</strong> (the default): next to your text cursor where macOS allows Jar to read its position. This needs the Accessibility permission. When an app does not expose its text cursor, the panel opens at the focused field or window, or at the mouse pointer.</li>
-    <li><strong>Mouse pointer</strong>, <strong>Center of screen</strong> or <strong>Last position</strong>.</li>
+    <li><strong>Mouse pointer</strong> (the default), <strong>Center of screen</strong> or <strong>Last position</strong>.</li>
   </ul>
   <p>When you open the panel from the menu bar icon, it opens below the icon.</p>
 
@@ -154,11 +139,11 @@ td:first-child{width:32%}
   <table>
     <thead><tr><th scope="col">Keys</th><th scope="col">What happens</th></tr></thead>
     <tbody>
-      <tr><td><kbd>⌥V</kbd></td><td>Open or close the panel (changeable)</td></tr>
-      <tr><td><kbd>↩</kbd></td><td>Paste the selected item</td></tr>
-      <tr><td><kbd>⇧↩</kbd></td><td>Paste as plain text</td></tr>
-      <tr><td><kbd>⌘↩</kbd></td><td>Copy only, without pasting</td></tr>
-      <tr><td><kbd>⌘1</kbd>–<kbd>⌘9</kbd></td><td>Paste one of the first nine rows</td></tr>
+      <tr><td><kbd>⌃V</kbd></td><td>Open or close the panel (changeable)</td></tr>
+      <tr><td><kbd>↩</kbd></td><td>Copy the selected item, then press <kbd>⌘V</kbd> in your app</td></tr>
+      <tr><td><kbd>⇧↩</kbd></td><td>Copy as plain text</td></tr>
+      <tr><td><kbd>⌘↩</kbd></td><td>Copy with formatting, whatever the plain-text setting</td></tr>
+      <tr><td><kbd>⌘1</kbd>–<kbd>⌘9</kbd></td><td>Copy one of the first nine rows</td></tr>
       <tr><td><kbd>↑</kbd> <kbd>↓</kbd> or <kbd>⌃N</kbd> <kbd>⌃P</kbd></td><td>Move the selection (wraps at the ends)</td></tr>
       <tr><td>Page Up/Down, Home/End</td><td>Jump a page, or to the first or last row</td></tr>
       <tr><td><kbd>⌘P</kbd></td><td>Pin or unpin</td></tr>
@@ -166,14 +151,14 @@ td:first-child{width:32%}
       <tr><td><kbd>⇧⌘⌫</kbd></td><td>Clear unpinned items (asks first)</td></tr>
       <tr><td><kbd>Space</kbd></td><td>Preview the whole item (when the search field is empty)</td></tr>
       <tr><td><kbd>Esc</kbd></td><td>Close the preview, then clear the search, then close the panel</td></tr>
-      <tr><td>Click a row</td><td>Paste it</td></tr>
+      <tr><td>Click a row</td><td>Copy it</td></tr>
       <tr><td>Click outside</td><td>Close the panel</td></tr>
     </tbody>
   </table>
-  <p>With Settings → General → “Always paste as plain text” on, <kbd>↩</kbd> and <kbd>⌘1</kbd>–<kbd>⌘9</kbd> paste plain text and <kbd>⇧↩</kbd> pastes with formatting. Images always paste as images. You can hide the ⌘1–9 hints in Settings → General.</p>
+  <p>With Settings → General → “Always paste as plain text” on, <kbd>↩</kbd> and <kbd>⌘1</kbd>–<kbd>⌘9</kbd> copy plain text and <kbd>⇧↩</kbd> copies with formatting. Images are always copied as images. You can hide the ⌘1–9 hints in Settings → General.</p>
 
-  <h2 id="hotkey">Can I change ⌥V?</h2>
-  <p>Yes: Settings → General → “Open clipboard history”, or in the welcome window. ⌥V normally types a character (√ on a US keyboard); while Jar runs, the shortcut takes that over in every app, so pick another shortcut if you type it. Some macOS 15 releases also restrict shortcuts that use only Option; if ⌥V does nothing, pick another. The menu bar icon always opens the panel too.</p>
+  <h2 id="hotkey">Can I change ⌃V?</h2>
+  <p>Yes: Settings → General → “Open clipboard history”, or in the welcome window. While Jar runs, ⌃V opens Jar in every app, so apps that use ⌃V themselves no longer see it: Terminal (insert the next key literally), Vim (visual block) and text fields (page down). Pick another shortcut if you use those. The menu bar icon always opens the panel too.</p>
 
   <h2 id="restricted">What does “Clipboard access is restricted” mean?</h2>
   <p>Recent versions of macOS (15.4 and later) can restrict whether an app may read the clipboard on its own. If Jar is set to ask or is denied, it shows this banner and a status row in Settings → Privacy. Jar never works around your choice. To record your history, allow Jar in Privacy &amp; Security (the Open Settings button takes you there).</p>

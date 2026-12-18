@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Jar – Clipboard History for Mac</title>
-<meta name="description" content="Jar keeps everything you copy on your Mac. Press ⌥V wherever you type, pick an item, and it pastes. Free, private, no account.">
+<meta name="description" content="Jar keeps everything you copy on your Mac. Press ⌃V wherever you type, pick an item, press ⌘V. Free, private, no account.">
 <meta name="color-scheme" content="light">
 <link rel="icon" type="image/png" href="assets/icon-512.png">
 <link rel="apple-touch-icon" href="assets/icon-512.png">
@@ -202,7 +202,7 @@ details[open] > summary::after{transform:rotate(-135deg);margin-top:-2px}
   <img class="icon" src="assets/icon-512.png" alt="" width="96" height="96">
   <p class="eyebrow">Clipboard history for Mac</p>
   <h1>Your clipboard<br>remembered</h1>
-  <p class="lead">Jar keeps what you copy, privately on your Mac. Press <kbd>⌥V</kbd> wherever you type to paste any of it again.</p>
+  <p class="lead">Jar keeps what you copy, privately on your Mac. Press <kbd>⌃V</kbd> wherever you type to paste any of it again.</p>
   <div class="cta">
     <span class="soon">Coming soon to the Mac App Store</span>
     <a href="#how">See how it works</a>
@@ -216,13 +216,13 @@ details[open] > summary::after{transform:rotate(-135deg);margin-top:-2px}
 <section id="how" class="wrap sec">
   <div class="head">
     <p class="eyebrow">How it works</p>
-    <h2>Copy. Press ⌥V. Paste</h2>
+    <h2>Copy. Press ⌃V. Paste</h2>
     <p class="lead">Nothing new to learn. Keep copying the way you do, and reach back for anything when you need it.</p>
   </div>
   <div class="demo">
     <div class="stage-box" id="stageBox">
       <button class="play" id="play" type="button" aria-pressed="false"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 1l9 5-9 5z"/></svg><span>Play</span></button>
-      <div class="stage" id="stage" role="img" aria-label="Demo: a note, an API key and a link are copied. In a message, Option V opens the Jar panel under the text cursor; the Down arrow selects the link and Return pastes it. Then typing gym finds a New Year's resolution copied on January 1, and Return pastes it. Last, typing token finds the API key, shown masked with a lock and the time until it is deleted.">
+      <div class="stage" id="stage" role="img" aria-label="Demo: a note, an API key and a link are copied. In a message, Control V opens the Jar panel; the Down arrow selects the link, Return copies it and Command V pastes it. Then typing gym finds a New Year's resolution copied on January 1, and Return and Command V paste it. Last, typing token finds the API key, shown masked with a lock and the time until it is deleted.">
         <div class="scene off" id="sceneCopy">
           <img class="jar" id="jar" src="assets/icon-512.png" alt="">
           <div class="copies">
@@ -257,7 +257,7 @@ details[open] > summary::after{transform:rotate(-135deg);margin-top:-2px}
     </div>
     <ol class="steps" id="steps">
       <li><button type="button" data-ch="0"><span class="n">1</span><b>Copy as usual</b><span class="d">Text, links, code and images are kept on your Mac.</span></button></li>
-      <li><button type="button" data-ch="1"><span class="n">2</span><b>Press ⌥V, pick, ↩</b><span class="d">Your history opens under the text cursor. <kbd>↩</kbd> pastes the selected item.</span></button></li>
+      <li><button type="button" data-ch="1"><span class="n">2</span><b>Press ⌃V, pick, ↩, ⌘V</b><span class="d">Your history opens over the app you're in. <kbd>↩</kbd> copies the item, <kbd>⌘V</kbd> pastes it.</span></button></li>
       <li><button type="button" data-ch="2"><span class="n">3</span><b>Search months back</b><span class="d">Type a few letters. Jar keeps 1,000 items by default, for as long as you like.</span></button></li>
       <li><button type="button" data-ch="3"><span class="n">4</span><b>Secrets stay masked</b><span class="d">Keys, passwords and card numbers show masked and are deleted after 10 minutes.</span></button></li>
     </ol>
@@ -272,14 +272,14 @@ details[open] > summary::after{transform:rotate(-135deg);margin-top:-2px}
   <div class="tiles">
     <div class="tile"><div class="g">Aa</div><h3>Search as you type</h3><p>Matches the exact characters you type, anywhere in an item. <code>user_id</code> finds <code>user_id</code>.</p></div>
     <div class="tile"><div class="g"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M15.6 2.6a1 1 0 0 1 1.4 0l4.4 4.4a1 1 0 0 1 0 1.4l-.9.9a2 2 0 0 1-2 .5l-3.2 3.2a5 5 0 0 1-1.2 5l-.7.7a1 1 0 0 1-1.4 0l-3.2-3.2-4.6 4.6a1 1 0 0 1-1.4-1.4l4.6-4.6-3.2-3.2a1 1 0 0 1 0-1.4l.7-.7a5 5 0 0 1 5-1.2l3.2-3.2a2 2 0 0 1 .5-2z"/></svg></div><h3>Pin what you reuse</h3><p>Addresses, replies, commands. Pinned items stay at the top and are never removed automatically.</p></div>
-    <div class="tile"><div class="g"><kbd>⇧</kbd><kbd>↩</kbd></div><h3>Plain text when you want it</h3><p>Formatting is kept when the app provides it. <kbd>⇧↩</kbd> pastes without it, and images paste as images.</p></div>
+    <div class="tile"><div class="g"><kbd>⇧</kbd><kbd>↩</kbd></div><h3>Plain text when you want it</h3><p>Formatting is kept when the app provides it. <kbd>⇧↩</kbd> copies without it, and images paste as images.</p></div>
     <div class="tile"><div class="g">1,000</div><h3>A history that lasts</h3><p>Keeps 1,000 items by default, up to 10,000. Choose how long, or let pins be the only things that stay.</p></div>
   </div>
   <div class="split">
     <div class="copy">
       <div class="g"><kbd>⌘</kbd><kbd>1</kbd></div>
-      <h3>Hold ⌘ for quick paste</h3>
-      <p>Numbers appear on the first nine items. Press <kbd>⌘1</kbd>–<kbd>⌘9</kbd> to paste one without moving the selection.</p>
+      <h3>Hold ⌘ for quick picks</h3>
+      <p>Numbers appear on the first nine items. Press <kbd>⌘1</kbd>–<kbd>⌘9</kbd> to copy one without moving the selection.</p>
     </div>
     <img src="assets/shots/panel-command-light.png" alt="The Jar panel while ⌘ is held: each of the first items shows its number, ⌘1 to ⌘6." width="472" height="552" loading="lazy">
   </div>
@@ -291,17 +291,17 @@ details[open] > summary::after{transform:rotate(-135deg);margin-top:-2px}
     <h2>Everything from the keyboard</h2>
   </div>
   <dl class="keylist">
-    <div><dt><kbd>⌥V</kbd></dt><dd>Open or close the panel. You can change it in Settings.</dd></div>
-    <div><dt><kbd>↩</kbd></dt><dd>Paste the selected item</dd></div>
-    <div><dt><kbd>⇧↩</kbd></dt><dd>Paste as plain text</dd></div>
-    <div><dt><kbd>⌘1</kbd>–<kbd>⌘9</kbd></dt><dd>Paste one of the first nine items</dd></div>
+    <div><dt><kbd>⌃V</kbd></dt><dd>Open or close the panel. You can change it in Settings.</dd></div>
+    <div><dt><kbd>↩</kbd></dt><dd>Copy the selected item, then press <kbd>⌘V</kbd></dd></div>
+    <div><dt><kbd>⇧↩</kbd></dt><dd>Copy as plain text</dd></div>
+    <div><dt><kbd>⌘1</kbd>–<kbd>⌘9</kbd></dt><dd>Copy one of the first nine items</dd></div>
     <div><dt><kbd>↑</kbd><kbd>↓</kbd></dt><dd>Move the selection</dd></div>
     <div><dt><kbd>Space</kbd></dt><dd>Preview the whole item</dd></div>
     <div><dt><kbd>⌘P</kbd></dt><dd>Pin or unpin</dd></div>
     <div><dt><kbd>⌘⌫</kbd></dt><dd>Delete the item</dd></div>
     <div><dt><kbd>Esc</kbd></dt><dd>Clear the search, then close the panel</dd></div>
   </dl>
-  <p class="note">Press <kbd>?</kbd> in the panel (or <kbd>⌘/</kbd>) to see them all. A click on an item pastes it too.</p>
+  <p class="note">Press <kbd>?</kbd> in the panel (or <kbd>⌘/</kbd>) to see them all. A click on an item copies it too.</p>
 </section>
 
 <section id="privacy" class="wrap sec">
@@ -322,15 +322,11 @@ details[open] > summary::after{transform:rotate(-135deg);margin-top:-2px}
 
 <section class="wrap sec">
   <div class="head">
-    <p class="eyebrow">One optional permission</p>
-    <h2>Pasting for you needs your OK</h2>
-    <p class="lead">To paste into another app, Jar presses <kbd>⌘V</kbd> for you. macOS lists this under Accessibility, and Jar asks once, on first launch.</p>
+    <p class="eyebrow">No special permissions</p>
+    <h2>Nothing to switch on</h2>
+    <p class="lead">Jar doesn't ask for Accessibility or any other access to your Mac. Pick an item and it's on your clipboard: press <kbd>⌘V</kbd> to paste.</p>
   </div>
-  <div class="pair">
-    <div class="tile"><h3>With it</h3><ul><li><kbd>↩</kbd>, <kbd>⌘1</kbd>–<kbd>⌘9</kbd> or a click pastes straight into your app.</li><li>The panel opens next to your text cursor.</li></ul></div>
-    <div class="tile"><h3>Without it</h3><ul><li>The item goes on your clipboard, and you press <kbd>⌘V</kbd>.</li><li>Everything else works the same.</li></ul></div>
-  </div>
-  <p class="note">Jar reads only where your text cursor is on screen, never the text in other apps. <a href="support.html#enable">Turning direct paste on</a></p>
+  <p class="note">Jar never reads the text in other apps and never presses keys for you. <a href="support.html#permissions">Which permissions Jar needs</a></p>
 </section>
 
 <section id="faq" class="wrap sec">
@@ -343,7 +339,7 @@ details[open] > summary::after{transform:rotate(-135deg);margin-top:-2px}
     <details><summary>Why not use the clipboard history in Spotlight?</summary><p>macOS 26 has one: press ⌘Space, then ⌘4. It keeps items for up to 7 days, and you paste with ⌘V yourself. Jar keeps history as long as you like, adds pins and its own shortcut, ignores the apps you choose, and can paste for you.</p></details>
     <details><summary>Will it save my passwords and API keys?</summary><p>It skips copies that password managers mark as private, and ignores Apple Passwords, Keychain Access and 1Password by default. When you copy something that looks like a secret from anywhere else, such as an API key, a token, a private key, a <code>PASSWORD=</code> line or a card number, Jar shows it masked, leaves it out of search and deletes it after 10 minutes. You can change the time or choose not to save secrets at all. Detection works by known patterns, so a secret in an unusual format can slip through; ignore that app or pause capture when in doubt.</p></details>
     <details><summary>What does it keep?</summary><p>Text (with its formatting when available) and images. It does not keep copied files. Text over 5 MB and images over 25 MB are skipped.</p></details>
-    <details><summary>Can I change ⌥V?</summary><p>Yes, in Settings → General. ⌥V normally types a character (√ on a US keyboard), and Jar takes it over in every app, so pick another shortcut if you use it.</p></details>
+    <details><summary>Can I change ⌃V?</summary><p>Yes, in Settings → General. Some apps use ⌃V themselves, such as Terminal and Vim, and Jar takes it over in every app, so pick another shortcut if you use it there.</p></details>
     <details><summary>Does it sync with iCloud or my iPhone?</summary><p>No. Jar has no network access at all. Your history exists only on the Mac where you copied it.</p></details>
     <details><summary>Is Jar related to Java's jar tool?</summary><p>No. Jar is a clipboard history app for macOS and has nothing to do with Java archives.</p></details>
   </div>
@@ -358,8 +354,8 @@ details[open] > summary::after{transform:rotate(-135deg);margin-top:-2px}
         <tr><th scope="row">Price</th><td>Free</td><td>Free from GitHub and Homebrew, or $9.99 on the Mac App Store<sup><a href="#s1" aria-label="Source 1">1</a>,<a href="#s2" aria-label="Source 2">2</a></sup></td><td>Subscription: $29.99 a year; lifetime option listed<sup><a href="#s3" aria-label="Source 3">3</a></sup></td><td>In the free plan; Pro is $10 a month or $96 a year. Not on the App Store<sup><a href="#s4" aria-label="Source 4">4</a></sup></td><td>Free, built in</td></tr>
         <tr><th scope="row">History kept</th><td>Up to 10,000 items (1,000 by default); pins kept</td><td>Up to 999 items (200 by default)<sup><a href="#s5" aria-label="Source 5">5</a></sup></td><td>Unlimited<sup><a href="#s3" aria-label="Source 3">3</a></sup></td><td>3 months free; unlimited with Pro<sup><a href="#s4" aria-label="Source 4">4</a></sup></td><td>30 min, 8 h or 7 days<sup><a href="#s6" aria-label="Source 6">6</a></sup></td></tr>
         <tr><th scope="row">Pinned items</th><td>Yes, in a section at the top</td><td>Yes<sup><a href="#s1" aria-label="Source 1">1</a></sup></td><td>Yes, pinboards<sup><a href="#s3" aria-label="Source 3">3</a></sup></td><td>Yes<sup><a href="#s7" aria-label="Source 7">7</a></sup></td><td>No<sup><a href="#s8" aria-label="Source 8">8</a></sup></td></tr>
-        <tr><th scope="row">How you open it</th><td><kbd>⌥V</kbd>, configurable</td><td><kbd>⇧⌘C</kbd>, configurable<sup><a href="#s1" aria-label="Source 1">1</a></sup></td><td>—</td><td>—</td><td><kbd>⌘Space</kbd>, then <kbd>⌘4</kbd><sup><a href="#s9" aria-label="Source 9">9</a></sup></td></tr>
-        <tr><th scope="row">Return pastes into the app you were using</th><td>Yes, with the optional Accessibility permission; otherwise it copies and asks you to press ⌘V</td><td>Copies by default; pasting is an opt-in setting<sup><a href="#s1" aria-label="Source 1">1</a></sup></td><td>Yes, with the Accessibility permission<sup><a href="#s10" aria-label="Source 10">10</a></sup></td><td>Yes<sup><a href="#s7" aria-label="Source 7">7</a></sup></td><td>No: copy, then press ⌘V yourself<sup><a href="#s9" aria-label="Source 9">9</a></sup></td></tr>
+        <tr><th scope="row">How you open it</th><td><kbd>⌃V</kbd>, configurable</td><td><kbd>⇧⌘C</kbd>, configurable<sup><a href="#s1" aria-label="Source 1">1</a></sup></td><td>—</td><td>—</td><td><kbd>⌘Space</kbd>, then <kbd>⌘4</kbd><sup><a href="#s9" aria-label="Source 9">9</a></sup></td></tr>
+        <tr><th scope="row">Return pastes into the app you were using</th><td>No: Return copies, then you press ⌘V. No Accessibility permission needed</td><td>Copies by default; pasting is an opt-in setting<sup><a href="#s1" aria-label="Source 1">1</a></sup></td><td>Yes, with the Accessibility permission<sup><a href="#s10" aria-label="Source 10">10</a></sup></td><td>Yes<sup><a href="#s7" aria-label="Source 7">7</a></sup></td><td>No: copy, then press ⌘V yourself<sup><a href="#s9" aria-label="Source 9">9</a></sup></td></tr>
         <tr><th scope="row">Search</th><td>Exact text, ignoring case, in the first 20,000 characters of each item</td><td>Exact by default, plus fuzzy, regex and mixed modes; first 1,000 characters<sup><a href="#s11" aria-label="Source 11">11</a></sup></td><td>Search with filters by app, type, date and device<sup><a href="#s3" aria-label="Source 3">3</a></sup></td><td>Search with a type filter<sup><a href="#s7" aria-label="Source 7">7</a></sup></td><td>—</td></tr>
         <tr><th scope="row">Finds text inside images (OCR)</th><td>No</td><td>Yes<sup><a href="#s12" aria-label="Source 12">12</a></sup></td><td>Yes<sup><a href="#s3" aria-label="Source 3">3</a></sup></td><td>Yes<sup><a href="#s7" aria-label="Source 7">7</a></sup></td><td>—</td></tr>
         <tr><th scope="row">Skips password-manager items</th><td>Yes; Passwords, Keychain Access and 1Password ignored by default</td><td>Yes<sup><a href="#s13" aria-label="Source 13">13</a></sup></td><td>Yes; notes that some browser extensions slip through<sup><a href="#s14" aria-label="Source 14">14</a></sup></td><td>Passwords and Keychain are on its disabled-apps list by default<sup><a href="#s7" aria-label="Source 7">7</a></sup></td><td>Relies on apps marking copies as concealed<sup><a href="#s8" aria-label="Source 8">8</a></sup></td></tr>
@@ -451,7 +447,7 @@ details[open] > summary::after{transform:rotate(-135deg);margin-top:-2px}
   const placeCaret = (after) => after.after(caret);
   const panelState = (s) => panel.querySelectorAll('img').forEach(img => img.classList.toggle('on', img.dataset.s === s));
   const currentState = () => [...panel.querySelectorAll('img')].find(i => i.classList.contains('on'))?.dataset.s || 'open';
-  // Like the app's "Near text cursor": the panel's left edge at the caret, its top just below the caret's line.
+  // The panel's left edge at the caret, its top just below the caret's line (where the pointer usually is).
   const openPanel = (s) => {
     const p = pos(caret);
     panel.style.left = `${p.x - MARGIN}px`;
@@ -511,26 +507,30 @@ details[open] > summary::after{transform:rotate(-135deg);margin-top:-2px}
     },
     async (id) => {
       setStep(1); setup[1](); await wait(800, id);
-      showKeys(['⌥', 'V']); await wait(300, id);
+      showKeys(['⌃', 'V']); await wait(300, id);
       openPanel('open'); await wait(900, id);
       showKeys(['↓']); panelState('down'); await wait(800, id);
       showKeys(['↩']); await wait(200, id);
-      closePanel(); insert(i1, LINK); placeCaret(i1); await wait(900, id);
+      closePanel(); await wait(300, id);
+      showKeys(['⌘', 'V']); await wait(200, id);
+      insert(i1, LINK); placeCaret(i1); await wait(900, id);
       showKeys([]);
     },
     async (id) => {
       setStep(2); setup[2](); await wait(700, id);
-      showKeys(['⌥', 'V']); await wait(300, id);
+      showKeys(['⌃', 'V']); await wait(300, id);
       openPanel('open'); await wait(700, id);
       await type(['g', 'gy', 'gym'], id, 320);
       showKeys([]); showCallout(); await wait(1600, id);
       showKeys(['↩']); await wait(200, id);
-      closePanel(); insert(i2, RESOLUTION); placeCaret(i2); await wait(600, id);
+      closePanel(); await wait(300, id);
+      showKeys(['⌘', 'V']); await wait(200, id);
+      insert(i2, RESOLUTION); placeCaret(i2); await wait(600, id);
       showKeys([]); await wait(900, id);
     },
     async (id) => {
       setStep(3); setup[3](); await wait(300, id);
-      showKeys(['⌥', 'V']); await wait(300, id);
+      showKeys(['⌃', 'V']); await wait(300, id);
       openPanel('open'); await wait(700, id);
       await type(['t', 'to', 'tok', 'toke', 'token'], id, 220);
       showKeys([]); await wait(2600, id);
